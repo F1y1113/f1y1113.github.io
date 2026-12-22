@@ -1,6 +1,6 @@
 # Content and asset sources
 
-The supplied 2026 CV v6 (2026_Yifei_Dong_CV_v6.pdf), updated on 2026-10-30, is the primary source for current appointments, education, publication status, awards, and service. The supplied previous homepage provides the avatar, social profiles, interests, and established publication links. The downloadable CV is an unchanged copy of the supplied PDF.
+The supplied 2026 CV v6 (2026_Yifei_Dong_CV_v6.pdf), updated on 2026-10-30, is the primary source for current appointments, education, publication status, awards, and service. The supplied previous homepage provides the avatar, social profiles, interests, and established publication links. The downloadable CV is an unchanged copy of the supplied v10 PDF.
 
 The user-supplied publication screenshot provides the title, author order, and April 24, 2026 date for “Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond,” shown separately under Technical Reports. The user supplied its PDF URL: https://arxiv.org/pdf/2604.22748. Per the user's editorial preference, the TRECVID 2022 paper is excluded from the web publication list and MaxSup appears last in Selected Publications.
 
@@ -62,7 +62,7 @@ Each news item describes a single event, ordered newest first. Current 2026 acce
 - Older conference/presentation months: NeurIPS 2025 (December), EMNLP 2025 Findings publication (November), CVPR 2025 Anti-UAV workshop award (June), NeurIPS 2024 Spotlight presentation (December), and EMNLP 2024 Oral/Outstanding Paper Finalist (November). These are conference/publication months, not claimed acceptance-notification dates.
 - September 2026 paper/RoboWorld announcements and September 2025 Ph.D. start retain the user-provided months. Carwein-Andrews PhD Fellowship (September 2025) and Top Scholar Award (April 2025) are separate news entries using dates explicitly supplied by the user.
 
-The v5 CV adds the UW Graduate School Conference Presentation Award (2026); the awards list also preserves the supplied EMNLP top-4.8% distinction, Anti-UAV one-of-two award, and TRECVID Oral designation. The downloaded CV is byte-for-byte identical to the latest supplied v6 PDF.
+The v5 CV adds the UW Graduate School Conference Presentation Award (2026); the awards list also preserves the supplied EMNLP top-4.8% distinction, Anti-UAV one-of-two award, and TRECVID Oral designation.
 
 News follows the user’s compact bullet-list reference: reverse-chronological lists, bold dates only, regular-weight conference/challenge links, and paper counts rather than titles. News appears in one scrollable region that initially fits the latest ten complete entries. Earlier entries remain in the same chronological list and are accessible by scrolling; there is no Show more disclosure. The height adapts to font loading and responsive text wrapping, and all news is visible when printing.
 

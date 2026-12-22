@@ -174,9 +174,11 @@ a:focus-visible, .news-window:focus-visible { outline: 2px solid #1772d0; outlin
 }
 @media print { .skip-link { display: none; } .publication-table tr { break-inside: avoid; } }
 
-/* The viewport initially fits ten complete news entries; older entries scroll. */
+.full-list { margin-left: 6px; white-space: nowrap; }
+
+/* Fit complete news entries and allow scrolling to older ones. */
 .news-window {
-  max-height: var(--news-window-height, 13em);
+  max-height: var(--news-window-height, 208px);
   overflow-y: auto;
   margin: 14px 0;
   scrollbar-width: thin;

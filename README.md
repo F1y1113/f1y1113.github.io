@@ -19,7 +19,7 @@ python3 -m http.server 8000 --bind 0.0.0.0
 - `assets/fonts/`：本地 Lato 字体（常规、粗体、斜体、粗斜体）及 OFL 许可。
 - `assets/images/`：旧主页头像、研究项目配图与机构标志，均保存在本地。
 - `assets/badges/`：已核实的 GitHub Stars 本地快照、日期与图标许可。
-- `assets/news.js`：根据字体和换行调整 News 窗口，默认展示最新 10 条；更早的新闻可滚动查看。
+- `assets/news.js`：根据字体和换行调整 News 窗口，默认展示最新 12 条；更早的新闻可滚动查看。
 - `assets/stars.js`：徽章服务成功加载时切换到实时星数；不可用时保留本地快照。
 - `assets/documents/Yifei_Dong_CV.pdf`：用户提供的最新版 CV v10 原文件。
 - `SOURCES.md`：内容与图片来源、维护注意事项。

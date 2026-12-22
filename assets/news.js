@@ -5,7 +5,7 @@
   if (!viewport || !list) return;
 
   const fitNews = () => {
-    const count = Number(viewport.dataset.visibleCount) || 10;
+    const count = Number(viewport.dataset.visibleCount) || 12;
     const last = list.children[Math.min(count, list.children.length) - 1];
     if (!last) return;
     const bottomPadding = parseFloat(getComputedStyle(list).paddingBottom) || 0;

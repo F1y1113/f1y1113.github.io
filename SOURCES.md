@@ -52,7 +52,9 @@ Star counts were checked on GitHub repository pages on 2026-10-13: `UWMILab/LCVN
 
 The Anti-UAV survey now uses the user-supplied figure. It has no Stars badge because no code repository is confirmed. The finance survey badge is omitted at the user’s request. Experience uses the user-supplied Graphen logo and CMU wordmark, alongside the existing UW mark.
 
-## News dates (updated 2026-10-14)
+## News dates
+
+The December 2026 oral presentation was reported by Yifei Dong and links to the [NeurIPS session](https://neurips.cc/virtual/2026/loc/atlanta/oral/154465).
 
 Each news item describes a single event, ordered newest first. Current 2026 acceptance items use the conference notification month; older presentation/award items use the conference month and explicitly say “presented” where appropriate.
 
@@ -64,7 +66,7 @@ Each news item describes a single event, ordered newest first. Current 2026 acce
 
 The v5 CV adds the UW Graduate School Conference Presentation Award (2026); the awards list also preserves the supplied EMNLP top-4.8% distinction, Anti-UAV one-of-two award, and TRECVID Oral designation.
 
-News follows the user’s compact bullet-list reference: reverse-chronological lists, bold dates only, regular-weight conference/challenge links, and paper counts rather than titles. News appears in one scrollable region that initially fits the latest ten complete entries. Earlier entries remain in the same chronological list and are accessible by scrolling; there is no Show more disclosure. The height adapts to font loading and responsive text wrapping, and all news is visible when printing.
+News follows the user’s compact bullet-list reference: reverse-chronological lists, bold dates only, regular-weight conference/challenge links, and paper counts rather than titles. News appears in one scrollable region that initially fits the latest twelve complete entries. Earlier entries remain in the same chronological list and are accessible by scrolling; there is no Show more disclosure. The height adapts to font loading and responsive text wrapping, and all news is visible when printing.
 
 Publication figures use a 38% desktop image column. Each figure fits within the adjacent text row’s height using `object-fit: contain`, preserving the full image and its original proportions. On narrow screens figures sit above the text, fit the available width, and are capped at 280px high.
 
@@ -76,4 +78,4 @@ The Graduate School Conference Presentation Award news uses August 2026, explici
 
 CV v6, supplied on 2026-10-30, updates the Experience credits: UW lists Zhi-Qi Cheng as Advisor and Qi Dai as Collaborator; CMU lists Zhi-Qi Cheng, Kate Whitefoot, and Alexander G. Hauptmann as Mentors; Graphen lists Ching-Yung Lin as Director. Positions and date ranges are unchanged. Teaching retains the course and university without “Spring 2026,” as explicitly requested.
 
-The News viewport includes an inline height and scrolling fallback, and the stylesheet and News script URLs are versioned. This prevents a newly deployed page from expanding all entries when the browser reuses a stylesheet from before the scrolling layout. The sizing script measures the tenth entry relative to the viewport, including list margins. The profile research sentence was updated at the user’s request to “My work focuses on embodied AI, world models, and multimodal large language models.”
+The News viewport includes an inline height and scrolling fallback, and the stylesheet and News script URLs are versioned. This prevents a newly deployed page from expanding all entries when the browser reuses a stylesheet from before the scrolling layout. The sizing script measures the last initially visible entry relative to the viewport, including list margins. The profile research sentence was updated at the user’s request to “My work focuses on embodied AI, world models, and multimodal large language models.”
